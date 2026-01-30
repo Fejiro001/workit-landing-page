@@ -1,0 +1,63 @@
+@font-face {
+  font-family: "Fraunces, sans-serif";
+  src: url("../fonts/fraunces/Fraunces-VariableFont_SOFT,WONK,opsz,wght.ttf");
+  font-weight: 600;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Manrope, sans-serif";
+  src: url("../fonts/manrope/Manrope-VariableFont_wght.ttf");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+*,
+*::after,
+*::before {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary-color: #44ffa1;
+  --secondary-color: #24053e;
+  --background-color: #fcf8ff;
+  --icon-color: #584d62;
+}
+
+.container {
+  padding: 1.25rem;
+  width: min(100% - 40px, 72rem);
+  margin-inline: auto;
+}
+
+header {
+  background-color: var(--secondary-color);
+}
+
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.25rem;
+}
+
+.logo {
+  width: 6rem;
+}
+
+.access-button {
+
+  color: #fff;
+}
+
+.hero-section {
+  background-color: var(--secondary-color);
+  border-radius: 0 0 100% 100%;
+}
+
+/* img {
+  width: 150px;
+} */
